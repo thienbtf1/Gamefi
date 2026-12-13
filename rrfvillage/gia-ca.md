@@ -120,3 +120,21 @@ Giá vốn Cream = 2×255 (sữa) + 3 NL×13 = **549 gold** → bán 260 = **l�
 | 1 | 2 Carrot Flour + 2 Rice Flour + 3 Wheat Flour | 1,878 | 2,693 gold + 53 XP | **+815** |
 | 2 | 18 Wheat + 2 Rice Flour + 3 Wheat Flour | 2,094 | 2,838 gold + 56 XP | **+744** |
 | 3 | 18 Wheat + 2 Carrot Flour + 3 Wheat Flour | 2,094 | 2,776 gold + 55 XP | **+682** |
+
+## 8. Task Board (bảng nhiệm vụ) – 12 nhiệm vụ/ngày, reset mỗi 24h
+
+Mỗi nhiệm vụ giao 1 loại hàng. Nút ⇅ kèm 1,000 coin (có vẻ là phí đổi nhiệm vụ – chưa xác nhận).
+Ví dụ ngày 2026-12-13 (thưởng quy ra coin/1 đơn vị):
+
+| Hàng | SL | Thưởng | Coin / 1 đơn vị | XP |
+|---|---|---|---|---|
+| Cream | 2 | 520 | 260 | 3 |
+| Corn Flour | 2 | 1,040 | 520 | 3 |
+| Wheat Flour | 4 | 1,100 | 275 | 5 |
+| Tomato | 14 | 1,008 | 72 | 20 |
+| Rice Flour | 2 | 690 | 345 | 2 |
+| Corn | 10 | 800 | 80 | 14 |
+| Leaves (rau lá xanh) | 8 | 64 | 8 | 11 |
+| Milk | 5 | 525 | 105 | 7 |
+
+Corn Seeds 50 coin → Corn Flour vốn hạt 250.
