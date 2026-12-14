@@ -233,6 +233,7 @@ Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
 | Tomato | 72 | 45 | 1.6 | 1 | 27 |
 | Corn | 80 | 50 | 1.6 | 1 | **30** |
 | Leaves | 8 | 0 | – | 4 | 2 |
+| Egg | 70 | ~33 | 2.1 | ~6.3 | ~6 |
 | Milk | 105 | 60 | 1.75 | 15 | 3 |
 | Wheat Flour | 275 | 150 | 1.8 | 8 | 16 |
 | Carrot Flour | 320 | 175 | 1.8 | 8 | 18 |
@@ -243,4 +244,6 @@ Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
 | Cookies | 590 | ~243 | 2.4 | ~32 | 11 |
 | Corn Bread | 855 | ~317 | 2.7 | ~24 | 23 |
 
-Chưa có giá trị: Cabbage, Egg, Chicken Feed, Cow Feed, Butter (SELLS 420), Cheese (SELLS 565).
+Kiểm chứng thêm (2026-12-15): 3386 = 13×70 + 715 + 3×275 + 13×72; 3305 = 855 + 13×70 + 3×275 + 715; 3623 = 19×49 + 855 + 13×72 + 17×53.
+
+Chưa có giá trị: Cabbage, Chicken Feed, Cow Feed, Butter (SELLS 420), Cheese (SELLS 565).
