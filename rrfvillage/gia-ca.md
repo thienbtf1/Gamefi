@@ -246,4 +246,8 @@ Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
 
 Kiểm chứng thêm (2026-12-15): 3386 = 13×70 + 715 + 3×275 + 13×72; 3305 = 855 + 13×70 + 3×275 + 715; 3623 = 19×49 + 855 + 13×72 + 17×53.
 
+**Đối chiếu toàn bộ (2026-12-15): 18 order + 8 nhiệm vụ Task Board.** 22/26 khớp đúng ×1.00.
+4 order ×1.25 đều là order xuất hiện từ 11/12 (thưởng cũ, có order kéo dài sang 12/12 vẫn giữ ×1.25). Mọi order từ 12/12 trở đi đều ×1.00.
+Script đối chiếu: `rrfvillage/tools/doi-chieu-order.py`.
+
 Chưa có giá trị: Cabbage, Chicken Feed, Cow Feed, Butter (SELLS 420), Cheese (SELLS 565).
