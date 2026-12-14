@@ -61,12 +61,12 @@ Mỗi phần craft tốn **3 năng lượng** (nhân theo số lượng), số l
 | Chicken Feed (Thức ăn gà) | 2 Corn + 2 rau lá xanh → **1 lần craft ra 3 túi** |
 | Pig Feed (Thức ăn heo) | chưa có số liệu |
 
-**Rau lá xanh**: không mua được, rơi ngẫu nhiên khi chặt cây. Quy ước tính: **trung bình 4 năng lượng = 1 rau lá xanh**.
+**Rau lá xanh**: không mua được, rơi ngẫu nhiên khi chặt cây. Quy ước tính: **trung bình ~7 năng lượng = 1 rau lá xanh** (thực tế 2026-12-15: chặt 8h–14h = 360 NL được 52–56 lá → 6.4–6.9 NL/lá; trước đây ước 4 NL là sai).
 
 Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lượng (làm 5 phần = 15 năng lượng).
 
-→ Chi phí 1 Cow Feed ≈ 2 Wheat + 2 rau (≈ 8 năng lượng chặt cây) + 3 năng lượng craft = **2 Wheat + ~11 năng lượng**
-→ 5 Cow Feed = 10 Wheat + 10 rau (≈ 40 năng lượng) + 15 năng lượng craft = **10 Wheat + ~55 năng lượng**
+→ Chi phí 1 Cow Feed ≈ 2 Wheat + 2 rau (≈ 14 năng lượng chặt cây) + 3 năng lượng craft = **2 Wheat + ~17 năng lượng** (+2 NL trồng lúa = 19)
+→ 5 Cow Feed = 10 Wheat + 10 rau (≈ 70 năng lượng) + 15 năng lượng craft = **10 Wheat + ~85 năng lượng**
 
 ## 4. Trạng thái tài khoản lúc chụp
 
@@ -85,9 +85,9 @@ Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lư�
 - Giá năng lượng: **67 năng lượng = 871 gold → 13 gold / 1 năng lượng**.
 - Cho bò ăn: **2 năng lượng + 1 bịch Cow Feed / lần** → 1 sữa.
 - Cho gà ăn: **2 năng lượng + 1 túi Chicken Feed / lần** → 1 trứng (giống bò).
-- Rau lá xanh ≈ 4 năng lượng ≈ 52 gold / rau.
+- Rau lá xanh ≈ **7 năng lượng** / lá.
 - **Năng lượng tự hồi: 1 phút = 1 năng lượng** (tối đa 80).
-- **Chặt cây: 2 năng lượng / lần**, cây mọc lại sau **15 phút**. Trung bình 2 lần chặt = 1 rau lá xanh.
+- **Chặt cây: 2 năng lượng / lần**, cây mọc lại sau **15 phút**. Trung bình ~3.5 lần chặt = 1 rau lá xanh.
 
 ## 6. Giá vốn quy đổi ra gold (1 phần)
 
@@ -124,7 +124,7 @@ Giá vốn Cream = 2×255 (sữa) + 3 NL×13 = **549 gold** → bán 260 = **l�
 
 *Egg: cho gà ăn = 1 túi Chicken Feed + 2 NL → tính 1 trứng (quy ước như sữa).*
 
-### Giá vốn nếu năng lượng tự hồi (chỉ tính tiền hạt)
+### Giá vốn nếu năng lượng tự hồi (chỉ tính tiền hạt) – NL theo lá = 7 NL
 
 | Vật phẩm | Coin (hạt) | Năng lượng |
 |---|---|---|
@@ -132,10 +132,10 @@ Giá vốn Cream = 2×255 (sữa) + 3 NL×13 = **549 gold** → bán 260 = **l�
 | Wheat Flour | 150 | 8 |
 | Carrot Flour / Rice Flour | 175 | 8 |
 | Corn Flour | 250 | 8 |
-| Milk | 60 | ~15 |
-| Cream | 120 | ~33 |
-| Chicken Feed (1 túi) | ~33 | ~4.3 |
-| Egg | ~33 | ~6.3 |
+| Milk | 60 | ~21 |
+| Cream | 120 | ~45 |
+| Chicken Feed (1 túi) | ~33 | ~6.3 |
+| Egg | ~33 | ~8.3 |
 
 ## 6c. Bakery (Lò bánh) – Lv 1 (lên cấp cần Reach Lv 16), lò 2 slot (slot 3 mở Lv2, slot 4 mở Lv3)
 
@@ -213,10 +213,10 @@ Lịch sử trước: Wheat từng 2.75 và 5.97; Milk từng 14; Feed Cow từn
 
 | Món | Vốn coin | NL | Thực nhận | Rokie / NL |
 |---|---|---|---|---|
-| Feed Chicken (1 túi) | ~33 | ~4.3 | 11.82 | **~2.7** |
-| Egg | ~33 | ~6.3 | 12.88 | ~2.0 |
-| Feed Cow | 60 | 13 | 8.23 | ~0.63 |
-| Milk | 60 | 15 | 7.96 | ~0.53 |
+| Feed Chicken (1 túi) | ~33 | ~6.3 | 11.82 | **~1.9** |
+| Egg | ~33 | ~8.3 | 12.88 | ~1.55 |
+| Feed Cow | 60 | 19 | 8.23 | ~0.43 |
+| Milk | 60 | 21 | 7.96 | ~0.38 |
 | Corn | 50 | 1 | 2.55 | 2.55 |
 | Wheat | 30 | 1 | 1.70 | 1.70 |
 
@@ -235,17 +235,17 @@ Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
 | Rice | 53 | 35 | 1.5 | 1 | 18 |
 | Tomato | 72 | 45 | 1.6 | 1 | 27 |
 | Corn | 80 | 50 | 1.6 | 1 | **30** |
-| Leaves | 8 | 0 | – | 4 | 2 |
-| Egg | 70 | ~33 | 2.1 | ~6.3 | ~6 |
-| Milk | 105 | 60 | 1.75 | 15 | 3 |
+| Leaves | 8 | 0 | – | 7 | 1 |
+| Egg | 70 | ~33 | 2.1 | ~8.3 | ~4.5 |
+| Milk | 105 | 60 | 1.75 | 21 | 2 |
 | Wheat Flour | 275 | 150 | 1.8 | 8 | 16 |
 | Carrot Flour | 320 | 175 | 1.8 | 8 | 18 |
 | Rice Flour | 345 | 175 | 2.0 | 8 | 21 |
 | Corn Flour | 520 | 250 | 2.1 | 8 | **34** |
-| Cream | 260 | 120 | 2.2 | 33 | 4 |
+| Cream | 260 | 120 | 2.2 | 45 | 3 |
 | Bread | 715 | 300 | 2.4 | 19 | 22 |
-| Cookies | 590 | ~243 | 2.4 | ~32 | 11 |
-| Corn Bread | 855 | ~317 | 2.7 | ~24 | 23 |
+| Cookies | 590 | ~243 | 2.4 | ~40 | 9 |
+| Corn Bread | 855 | ~317 | 2.7 | ~28 | 19 |
 
 Kiểm chứng thêm (2026-12-15): 3386 = 13×70 + 715 + 3×275 + 13×72; 3305 = 855 + 13×70 + 3×275 + 715; 3623 = 19×49 + 855 + 13×72 + 17×53.
 
