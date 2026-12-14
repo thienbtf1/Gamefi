@@ -15,5 +15,5 @@ https://raw.githubusercontent.com/thienbtf1/gamefi/main/rrfvillage/gia-ca.md
 
 1. Đọc file dữ liệu của game được hỏi, trả lời bằng tiếng Việt.
 2. Tính lãi/lỗ theo các quy ước ghi trong file (giá năng lượng, tỷ giá Rokie ↔ coin, phí chợ…).
-3. Chỉ tính **tiền hạt**; năng lượng tự hồi (1 phút = 1 NL), không mua. Ghi kèm số năng lượng và coin lãi / 1 năng lượng.
+3. Chỉ tính **tiền hạt**; năng lượng tự hồi (1 phút = 1 NL), không mua. Mỗi order/món chỉ cần báo: **lãi bao nhiêu coin** và **tổng năng lượng tốn**.
 4. Số liệu thiếu thì nói rõ là giả định.
