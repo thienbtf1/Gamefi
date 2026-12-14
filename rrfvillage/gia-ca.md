@@ -5,7 +5,7 @@ Ghi lại từ ảnh chụp màn hình ngày 2026-12-11 (18:26). Số liệu có
 > **Quy tắc chung:** mọi số liệu công thức (nguyên liệu + năng lượng) là cho **1 phần**.
 > Làm N phần thì nhân N cả nguyên liệu lẫn năng lượng (2 phần = x2 năng lượng, x2 vật phẩm).
 >
-> **Giá "SELLS" trong các xưởng (Dairy, Bakery…) là giá ảo, KHÔNG bán được.** Chỉ tính giá trị qua
+> **Giá "SELLS" trong các xưởng (Dairy, Bakery…) KHÔNG bán thẳng được** – nhưng chính là giá trị món đó khi giao Delivery/Task Board (xem mục 10). Chỉ tính giá trị qua
 > **Delivery Orders / Task Board** (coin) hoặc **bán trên chợ** (Rokie). Cột "giá bán/lãi" theo SELLS bên dưới chỉ để tham khảo.
 
 ## 1. Farm Store – Hạt giống (SEEDS · 12 loại)
@@ -216,3 +216,31 @@ Lịch sử trước: Wheat từng 2.75 và 5.97; Milk từng 14; Feed Cow từn
 | Milk | 60 | 15 | 7.96 | ~0.53 |
 | Corn | 50 | 1 | 2.55 | 2.55 |
 | Wheat | 30 | 1 | 1.70 | 1.70 |
+
+## 10. Giá trị Delivery của từng món (suy ra từ các order thật)
+
+**Phát hiện: thưởng coin của Delivery Order = tổng giá trị từng món** (giá trị này trùng giá "SELLS"/Task Board).
+Đa số order ×1.0; một số order hôm 2026-12-11 được ×1.25 (thưởng thêm 25%).
+Kiểm chứng khớp chính xác: 2586 = 8×105 + 12×72 + 21×42; 3732 = 3×275 + 19×49 + 13×72 + 4×260; 3570 = 715 + 3×320 + 855 + 2×520.
+
+Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
+
+| Món | Giá trị delivery | Vốn hạt | Hệ số | NL | Lãi / NL |
+|---|---|---|---|---|---|
+| Wheat | 42 | 30 | 1.4 | 1 | 12 |
+| Carrot | 49 | 35 | 1.4 | 1 | 14 |
+| Rice | 53 | 35 | 1.5 | 1 | 18 |
+| Tomato | 72 | 45 | 1.6 | 1 | 27 |
+| Corn | 80 | 50 | 1.6 | 1 | **30** |
+| Leaves | 8 | 0 | – | 4 | 2 |
+| Milk | 105 | 60 | 1.75 | 15 | 3 |
+| Wheat Flour | 275 | 150 | 1.8 | 8 | 16 |
+| Carrot Flour | 320 | 175 | 1.8 | 8 | 18 |
+| Rice Flour | 345 | 175 | 2.0 | 8 | 21 |
+| Corn Flour | 520 | 250 | 2.1 | 8 | **34** |
+| Cream | 260 | 120 | 2.2 | 33 | 4 |
+| Bread | 715 | 300 | 2.4 | 19 | 22 |
+| Cookies | 590 | ~243 | 2.4 | ~32 | 11 |
+| Corn Bread | 855 | ~317 | 2.7 | ~24 | 23 |
+
+Chưa có giá trị: Cabbage, Egg, Chicken Feed, Cow Feed, Butter (SELLS 420), Cheese (SELLS 565).
