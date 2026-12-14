@@ -171,3 +171,48 @@ Ví dụ ngày 2026-12-13 (thưởng quy ra coin/1 đơn vị):
 | Milk | 5 | 525 | 105 | 7 |
 
 Corn Seeds 50 coin → Corn Flour vốn hạt 250.
+
+## 9. Farmers' Market (chợ, giá bằng Rokie/Ronke) – giá THAY ĐỔI theo cung cầu
+
+Giá trên tag = giá rẻ nhất đang rao bán. Phí bán 15%. **Thanh khoản tốt chủ yếu: Milk, Feed Cow, Feed Chicken** (nhiều món khác khó bán).
+
+Snapshot 2026-12-14 20:55:
+
+| Món | Giá | Đang bán / người bán |
+|---|---|---|
+| Wheat | 2.00 | 1956 / 25 |
+| Tomato | 2.55 | 847 / 16 |
+| Cabbage | 1.64 | 756 / 28 |
+| Rice | 2.20 | 722 / 23 |
+| Corn | 3.00 | 676 / 38 |
+| Carrot | 2.50 | 531 / 16 |
+| Potato | 5.63 | 451 / 36 |
+| Pumpkin | 350 | 43 / 4 |
+| Egg | 15.15 | 486 / 18 |
+| Milk | 9.37 | 249 / 25 |
+| Feed Chicken | 13.90 | 186 / 16 |
+| Feed Cow | 9.68 | 113 / 21 |
+| Corn Flour | 9.50 | 96 / 26 |
+| Wheat Flour | 9.20 | 82 / 14 |
+| Cream | 28.50 | 68 / 16 |
+| Carrot Flour | 12.00 | 64 / 12 |
+| Rice Flour | 9.70 | 59 / 15 |
+| Bread | 120 | 27 / 7 |
+| Potato Flour | 100 | 12 / 7 |
+| Iron Bar | 199 | 33 / 3 |
+| Quarry Relic (Common) / (Uncommon) | 20 / 119 | 64 / 29 |
+| Livestock Relic (Common) | 20 | 53 |
+| Garden Relic (Common) | 35 (Uncommon vừa bán 145) | 50 |
+
+Lịch sử trước: Wheat từng 2.75 và 5.97; Milk từng 14; Feed Cow từng 9.
+
+### Hiệu quả bán chợ (NL tự hồi, chỉ tính tiền hạt, sau phí 15%) – theo snapshot trên
+
+| Món | Vốn coin | NL | Thực nhận | Rokie / NL |
+|---|---|---|---|---|
+| Feed Chicken (1 túi) | ~33 | ~4.3 | 11.82 | **~2.7** |
+| Egg | ~33 | ~6.3 | 12.88 | ~2.0 |
+| Feed Cow | 60 | 13 | 8.23 | ~0.63 |
+| Milk | 60 | 15 | 7.96 | ~0.53 |
+| Corn | 50 | 1 | 2.55 | 2.55 |
+| Wheat | 30 | 1 | 1.70 | 1.70 |
