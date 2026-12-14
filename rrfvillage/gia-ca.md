@@ -144,8 +144,8 @@ Mỗi mẻ (1 bánh) tốn **3 NL**.
 | Bánh | Nguyên liệu | Thời gian | Giá bán | Vốn (mua NL) | Lãi (mua NL) | Vốn (NL tự hồi) | NL | Lãi (NL tự hồi) |
 |---|---|---|---|---|---|---|---|---|
 | Bread | 2 Wheat Flour | 5 phút | 715 | 547 | +168 | 300 | 19 | **+415** |
-| Cookies | 1 Wheat Flour + 1 Egg + 1 Milk | 7 phút | 590 | ~664 | **−74** | ~243 | ~32 | +347 |
-| Corn Bread | 1 Corn Flour + 2 Egg | 10 phút | 855 | ~624 | +231 | ~317 | ~24 | **+538** |
+| Cookies | 1 Wheat Flour + 1 Egg + 1 Milk | 7 phút | 590 | ~664 | **−74** | ~243 | ~40 | +347 |
+| Corn Bread | 1 Corn Flour + 2 Egg | 10 phút | 855 | ~624 | +231 | ~317 | ~28 | **+538** |
 
 Chưa mở: Croissant, Honey Cake, Carrot Cake (Lv2); Rice Cake, Cassava Chips, Cheese Pizza (Lv3).
 
