@@ -4,6 +4,9 @@ Ghi lại từ ảnh chụp màn hình ngày 2026-12-11 (18:26). Số liệu có
 
 > **Quy tắc chung:** mọi số liệu công thức (nguyên liệu + năng lượng) là cho **1 phần**.
 > Làm N phần thì nhân N cả nguyên liệu lẫn năng lượng (2 phần = x2 năng lượng, x2 vật phẩm).
+>
+> **Giá "SELLS" trong các xưởng (Dairy, Bakery…) là giá ảo, KHÔNG bán được.** Chỉ tính giá trị qua
+> **Delivery Orders / Task Board** (coin) hoặc **bán trên chợ** (Rokie). Cột "giá bán/lãi" theo SELLS bên dưới chỉ để tham khảo.
 
 ## 1. Farm Store – Hạt giống (SEEDS · 12 loại)
 
