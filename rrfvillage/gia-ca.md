@@ -77,7 +77,8 @@ Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lư�
 - Muốn có Rokie (rút được) phải bán hàng trên chợ, **phí chợ hiện tại 15%**.
 
 - Giá năng lượng: **67 năng lượng = 871 gold → 13 gold / 1 năng lượng**.
-- Cho bò ăn: **2 năng lượng / lần**.
+- Cho bò ăn: **2 năng lượng + 1 bịch Cow Feed / lần** → 1 sữa.
+- Cho gà ăn: **2 năng lượng + 1 túi Chicken Feed / lần** → 1 trứng (giống bò).
 - Rau lá xanh ≈ 4 năng lượng ≈ 52 gold / rau.
 - **Năng lượng tự hồi: 1 phút = 1 năng lượng** (tối đa 80).
 - **Chặt cây: 2 năng lượng / lần**, cây mọc lại sau **15 phút**. Trung bình 2 lần chặt = 1 rau lá xanh.
