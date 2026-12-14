@@ -52,7 +52,7 @@ Mỗi phần craft tốn **3 năng lượng** (nhân theo số lượng), số l
 | Công thức | Nguyên liệu (cho 1 phần) |
 |---|---|
 | Cow Feed (Thức ăn bò) | 2 Wheat + 2 rau lá xanh |
-| Chicken Feed (Thức ăn gà) | chưa có số liệu |
+| Chicken Feed (Thức ăn gà) | 2 Corn + 2 rau lá xanh → **1 lần craft ra 3 túi** |
 | Pig Feed (Thức ăn heo) | chưa có số liệu |
 
 **Rau lá xanh**: không mua được, rơi ngẫu nhiên khi chặt cây. Quy ước tính: **trung bình 4 năng lượng = 1 rau lá xanh**.
@@ -100,6 +100,8 @@ Giả định: 1 hạt → 1 nông sản. **Trồng mỗi cây tốn 1 năng lư
 | Rice Flour | 5×48 + 39 | 279 |
 | Cow Feed | 2×43 + 2 rau×52 + 3 NL×13 | 229 |
 | Milk (Sữa bò) | 1 Cow Feed + 2 NL cho ăn (26) | 255 |
+| Chicken Feed (1 túi) | (2×63 + 2 rau×52 + 39) / 3 | ~90 |
+| Egg (Trứng) | 1 túi Chicken Feed + 2 NL cho ăn (26) | ~116 |
 
 *Milk: 1 lần cho ăn = 1 bịch Cow Feed + 2 NL → tính 1 sữa (thực tế đôi khi ra 2–3 do may mắn, nhưng quy ước tính 1). Chưa tính tiền mua bò.*
 
@@ -112,6 +114,33 @@ Giả định: 1 hạt → 1 nông sản. **Trồng mỗi cây tốn 1 năng lư
 | Cheese (Phô mai) | chưa có số liệu | ? | ? | 565 | Dairy Lv 3 |
 
 Giá vốn Cream = 2×255 (sữa) + 3 NL×13 = **549 gold** → bán 260 = **lỗ ~289/phần** (chỉ nên làm để giao order nếu thưởng cao).
+
+*Egg: cho gà ăn = 1 túi Chicken Feed + 2 NL → tính 1 trứng (quy ước như sữa).*
+
+### Giá vốn nếu năng lượng tự hồi (chỉ tính tiền hạt)
+
+| Vật phẩm | Coin (hạt) | Năng lượng |
+|---|---|---|
+| Wheat / Carrot / Rice / Tomato / Corn | 30 / 35 / 35 / 45 / 50 | 1 |
+| Wheat Flour | 150 | 8 |
+| Carrot Flour / Rice Flour | 175 | 8 |
+| Corn Flour | 250 | 8 |
+| Milk | 60 | ~15 |
+| Cream | 120 | ~33 |
+| Chicken Feed (1 túi) | ~33 | ~4.3 |
+| Egg | ~33 | ~6.3 |
+
+## 6c. Bakery (Lò bánh) – Lv 1 (lên cấp cần Reach Lv 16), lò 2 slot (slot 3 mở Lv2, slot 4 mở Lv3)
+
+Mỗi mẻ (1 bánh) tốn **3 NL**.
+
+| Bánh | Nguyên liệu | Thời gian | Giá bán | Vốn (mua NL) | Lãi (mua NL) | Vốn (NL tự hồi) | NL | Lãi (NL tự hồi) |
+|---|---|---|---|---|---|---|---|---|
+| Bread | 2 Wheat Flour | 5 phút | 715 | 547 | +168 | 300 | 19 | **+415** |
+| Cookies | 1 Wheat Flour + 1 Egg + 1 Milk | 7 phút | 590 | ~664 | **−74** | ~243 | ~32 | +347 |
+| Corn Bread | 1 Corn Flour + 2 Egg | 10 phút | 855 | ~624 | +231 | ~317 | ~24 | **+538** |
+
+Chưa mở: Croissant, Honey Cake, Carrot Cake (Lv2); Rice Cake, Cassava Chips, Cheese Pizza (Lv3).
 
 ## 7. Delivery Orders (ví dụ 2026-12-11 18:40, giới hạn 8 chuyến/ngày)
 
