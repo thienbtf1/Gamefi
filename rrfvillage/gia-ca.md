@@ -211,6 +211,13 @@ Snapshot 2026-12-14 20:55:
 | Livestock Relic (Common) | 20 | 53 |
 | Garden Relic (Common) | 35 (Uncommon vừa bán 145) | 50 |
 
+Snapshot 2026-12-15 22:21 (Crops): Wheat 2.00 (2003/21), Tomato 1.59 (1312/25), Carrot 2.09 (868/23), Rice 2.00 (865/31),
+Cabbage 2.30 (622/23), Potato 1.50 (564/46), Corn 3.64 (501/27), Pumpkin 174 (172/15), Eggplant 9.52 (41/10),
+Quarry Relic (Common) 19, Livestock Relic 14, Garden Relic (Common) 15.
+
+Giá hòa vốn khi bán chợ nếu quy 1 Rokie = 4 coin (sau phí 15%): giá cần = tiền hạt / 3.4
+→ Wheat 8.8 · Carrot/Rice 10.3 · Cabbage 11.8 · Tomato 13.2 · Corn 14.7 · Eggplant 16.2 · Potato 20.6 · Pumpkin 23.5.
+
 Lịch sử trước: Wheat từng 2.75 và 5.97; Milk từng 14; Feed Cow từng 9.
 
 ### Hiệu quả bán chợ (NL tự hồi, chỉ tính tiền hạt, sau phí 15%) – theo snapshot trên
