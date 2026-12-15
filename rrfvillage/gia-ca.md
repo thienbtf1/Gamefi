@@ -175,6 +175,10 @@ Ví dụ ngày 2026-12-13 (thưởng quy ra coin/1 đơn vị):
 
 Corn Seeds 50 coin → Corn Flour vốn hạt 250.
 
+2026-12-15: Bread 4 → 2,860 (+5/6 XP); Cookies 2 → 1,180 (+3 XP); Cream 2 → 520 (+3 XP).
+
+**So với Delivery: coin y hệt (cả hai = tổng giá trị món ×1.0)**, nhưng XP Task Board rất thấp (3–6 XP/nhiệm vụ so với 40–69 XP/order delivery). Task Board: 12 nhiệm vụ/ngày, 1 loại hàng/nhiệm vụ; Delivery: 8 chuyến/ngày.
+
 ## 9. Farmers' Market (chợ, giá bằng Rokie/Ronke) – giá THAY ĐỔI theo cung cầu
 
 Giá trên tag = giá rẻ nhất đang rao bán. Phí bán 15%. **Thanh khoản tốt chủ yếu: Milk, Feed Cow, Feed Chicken** (nhiều món khác khó bán).

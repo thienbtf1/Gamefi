@@ -21,6 +21,7 @@ orders=[
 ("Task cream",{"cream":2},520),("Task cornflour",{"CornF":2},1040),("Task WF",{"WF":4},1100),
 ("Task tomato",{"tomato":14},1008),("Task RF",{"RF":2},690),("Task corn",{"corn":10},800),
 ("Task leaves",{"leaves":8},64),("Task milk",{"milk":5},525),
+("Task bread 15/12",{"bread":4},2860),("Task cookies 15/12",{"cookies":2},1180),("Task cream 15/12",{"cream":2},520),
 ]
 for n,o,r in orders:
     s=sum(v[k]*q for k,q in o.items())
