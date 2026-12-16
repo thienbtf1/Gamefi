@@ -62,6 +62,7 @@ Mỗi phần craft tốn **3 năng lượng** (nhân theo số lượng), số l
 | Pig Feed (Thức ăn heo) | chưa có số liệu |
 
 **Rau lá xanh**: không mua được, rơi ngẫu nhiên khi chặt cây. Quy ước tính: **trung bình ~7 năng lượng = 1 rau lá xanh** (thực tế 2026-12-15: chặt 8h–14h = 360 NL được 52–56 lá → 6.4–6.9 NL/lá; trước đây ước 4 NL là sai).
+Tỷ lệ chính thức từ server: **lá rơi 25% mỗi lần chặt** → lý thuyết 4 lần chặt = **8 NL/lá** (xem mục 11).
 
 Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lượng (làm 5 phần = 15 năng lượng).
 
@@ -87,7 +88,7 @@ Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lư�
 - Cho gà ăn: **2 năng lượng + 1 túi Chicken Feed / lần** → 1 trứng (giống bò).
 - Rau lá xanh ≈ **7 năng lượng** / lá.
 - **Năng lượng tự hồi: 1 phút = 1 năng lượng** (tối đa 80).
-- **Chặt cây: 2 năng lượng / lần**, cây mọc lại sau **15 phút**. Trung bình ~3.5 lần chặt = 1 rau lá xanh.
+- **Chặt cây: 2 năng lượng / lần**, cây mọc lại sau **15 phút**. Thực đo ~3.5 lần chặt = 1 rau lá xanh; tỷ lệ chính thức 25% → lý thuyết 4 lần chặt (mục 11).
 
 ## 6. Giá vốn quy đổi ra gold (1 phần)
 
@@ -265,3 +266,23 @@ Kiểm chứng thêm (2026-12-15): 3386 = 13×70 + 715 + 3×275 + 13×72; 3305 =
 Script đối chiếu: `rrfvillage/tools/doi-chieu-order.py`.
 
 Chưa có giá trị: Cabbage, Chicken Feed, Cow Feed, Butter (SELLS 420), Cheese (SELLS 565).
+
+## 11. Tỷ lệ rơi khi chặt cây (số chính thức từ server, 2026-12-16)
+
+Nguồn: API công khai của game `https://api.rrfvillage.xyz/api/catalog/item-sources` (bảng game dùng để hiện "Chop a tree: X% per chop").
+Cherry Tree, Oak Tree, Pine Tree **giống hệt nhau**. Mỗi món tung xác suất **riêng** (tổng 155%) → 1 lần chặt có thể ra nhiều món hoặc không ra gì.
+
+| Vật phẩm | Tỷ lệ / lần chặt | Độ hiếm | Số lần chặt trung bình / 1 món | NL / 1 món (2 NL/lần chặt) |
+|---|---|---|---|---|
+| Log (gỗ) | 40% | common | 2.5 | 5 |
+| Plant Fiber (sợi cây) | 35% | common | 2.9 | 5.7 |
+| Hardwood (gỗ cứng) | 30% | uncommon | 3.3 | 6.7 |
+| **Leaves (rau lá xanh)** | **25%** | common | **4** | **8** |
+| Sap (nhựa cây) | 20% | uncommon | 5 | 10 |
+| Amber Crystal (hổ phách) | 2.5% | rare | 40 | 80 |
+| Ancient Branch (cành cổ) | 2.5% | rare | 40 | 80 |
+
+- Lý thuyết 8 NL/lá; thực đo 2026-12-15 được ~6.4–6.9 NL/lá (may hơn trung bình) → bảng giá vốn vẫn dùng quy ước **~7 NL/lá**.
+- Xui là bình thường: chặt 20 lần trung bình 5 lá, nhưng ~9% khả năng chỉ được ≤ 2 lá.
+- Mỗi lần chặt còn ra thêm gỗ, sợi, gỗ cứng, nhựa → NL chặt cây không chỉ để lấy lá.
+- Chặt cây và đào mỏ đôi khi hiện popup **kiểm tra người thật** (PresenceCheck: chạm đúng ô trong thời gian giới hạn).
