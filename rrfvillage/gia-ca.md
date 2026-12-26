@@ -92,24 +92,28 @@ Năng lượng craft tính **theo từng phần**: 3 năng lượng × số lư�
 
 ## 6. Giá vốn quy đổi ra gold (1 phần)
 
-Giả định: 1 hạt → 1 nông sản. **Trồng mỗi cây tốn 1 năng lượng** (hiện tại mọi cây đều 1 NL; nếu cây nào khác sẽ cập nhật ở đây).
+Giả định: 1 hạt → 1 nông sản. **Năng lượng trồng khác nhau theo cây** (sửa 2026-12-27: trước ghi mọi cây 1 NL là sai; cà chua 2 NL đã xác nhận trong game, các cây khác theo danh mục server `plant_energy`).
 
 | Cây | Năng lượng trồng |
 |---|---|
-| Tất cả cây hiện có (Wheat, Carrot, Rice, Cabbage, Tomato, Corn, Eggplant, Cassava, Potato, Pumpkin, Chili, Sugarcane) | 1 |
+| Wheat, Carrot, Rice, Cabbage | 1 |
+| **Tomato, Corn**, Eggplant, Cassava, Potato, Pumpkin | **2** |
+| Chili, Sugarcane | 3 |
 
 | Vật phẩm | Cách tính | Giá vốn (gold) |
 |---|---|---|
 | Wheat | hạt 30 + 1 NL (13) | 43 |
 | Carrot | hạt 35 + 13 (bán ra 49 → chỉ lãi 1) | 48 |
 | Rice | hạt 35 + 13 | 48 |
+| Tomato | hạt 45 + 2 NL (26) | 71 |
+| Corn | hạt 50 + 2 NL (26) | 76 |
 | Wheat Flour | 5×43 + 3 NL×13 | 254 |
 | Carrot Flour | 5×48 + 39 | 279 |
 | Rice Flour | 5×48 + 39 | 279 |
 | Cow Feed | 2×43 + 2 rau×52 + 3 NL×13 | 229 |
 | Milk (Sữa bò) | 1 Cow Feed + 2 NL cho ăn (26) | 255 |
-| Chicken Feed (1 túi) | (2×63 + 2 rau×52 + 39) / 3 | ~90 |
-| Egg (Trứng) | 1 túi Chicken Feed + 2 NL cho ăn (26) | ~116 |
+| Chicken Feed (1 túi) | (2×76 + 2 rau×52 + 39) / 3 | ~98 |
+| Egg (Trứng) | 1 túi Chicken Feed + 2 NL cho ăn (26) | ~124 |
 
 *Milk: 1 lần cho ăn = 1 bịch Cow Feed + 2 NL → tính 1 sữa (thực tế đôi khi ra 2–3 do may mắn, nhưng quy ước tính 1). Chưa tính tiền mua bò.*
 
@@ -129,14 +133,15 @@ Giá vốn Cream = 2×255 (sữa) + 3 NL×13 = **549 gold** → bán 260 = **l�
 
 | Vật phẩm | Coin (hạt) | Năng lượng |
 |---|---|---|
-| Wheat / Carrot / Rice / Tomato / Corn | 30 / 35 / 35 / 45 / 50 | 1 |
+| Wheat / Carrot / Rice | 30 / 35 / 35 | 1 |
+| Tomato / Corn | 45 / 50 | 2 |
 | Wheat Flour | 150 | 8 |
 | Carrot Flour / Rice Flour | 175 | 8 |
-| Corn Flour | 250 | 8 |
+| Corn Flour | 250 | 13 |
 | Milk | 60 | ~21 |
 | Cream | 120 | ~45 |
-| Chicken Feed (1 túi) | ~33 | ~6.3 |
-| Egg | ~33 | ~8.3 |
+| Chicken Feed (1 túi) | ~33 | ~7 |
+| Egg | ~33 | ~9 |
 
 ## 6c. Bakery (Lò bánh) – Lv 1 (lên cấp cần Reach Lv 16), lò 2 slot (slot 3 mở Lv2, slot 4 mở Lv3)
 
@@ -145,8 +150,8 @@ Mỗi mẻ (1 bánh) tốn **3 NL**.
 | Bánh | Nguyên liệu | Thời gian | Giá bán | Vốn (mua NL) | Lãi (mua NL) | Vốn (NL tự hồi) | NL | Lãi (NL tự hồi) |
 |---|---|---|---|---|---|---|---|---|
 | Bread | 2 Wheat Flour | 5 phút | 715 | 547 | +168 | 300 | 19 | **+415** |
-| Cookies | 1 Wheat Flour + 1 Egg + 1 Milk | 7 phút | 590 | ~664 | **−74** | ~243 | ~40 | +347 |
-| Corn Bread | 1 Corn Flour + 2 Egg | 10 phút | 855 | ~624 | +231 | ~317 | ~28 | **+538** |
+| Cookies | 1 Wheat Flour + 1 Egg + 1 Milk | 7 phút | 590 | ~672 | **−82** | ~243 | ~41 | +347 |
+| Corn Bread | 1 Corn Flour + 2 Egg | 10 phút | 855 | ~706 | +149 | ~317 | ~34 | **+538** |
 
 Chưa mở: Croissant, Honey Cake, Carrot Cake (Lv2); Rice Cake, Cassava Chips, Cheese Pizza (Lv3).
 
@@ -225,11 +230,11 @@ Lịch sử trước: Wheat từng 2.75 và 5.97; Milk từng 14; Feed Cow từn
 
 | Món | Vốn coin | NL | Thực nhận | Rokie / NL |
 |---|---|---|---|---|
-| Feed Chicken (1 túi) | ~33 | ~6.3 | 11.82 | **~1.9** |
-| Egg | ~33 | ~8.3 | 12.88 | ~1.55 |
+| Feed Chicken (1 túi) | ~33 | ~7 | 11.82 | **~1.7** |
+| Egg | ~33 | ~9 | 12.88 | ~1.4 |
 | Feed Cow | 60 | 19 | 8.23 | ~0.43 |
 | Milk | 60 | 21 | 7.96 | ~0.38 |
-| Corn | 50 | 1 | 2.55 | 2.55 |
+| Corn | 50 | 2 | 2.55 | 1.28 |
 | Wheat | 30 | 1 | 1.70 | 1.70 |
 
 ## 10. Giá trị Delivery của từng món (suy ra từ các order thật)
@@ -245,19 +250,19 @@ Lãi/NL tính khi năng lượng tự hồi (chỉ trừ tiền hạt).
 | Wheat | 42 | 30 | 1.4 | 1 | 12 |
 | Carrot | 49 | 35 | 1.4 | 1 | 14 |
 | Rice | 53 | 35 | 1.5 | 1 | 18 |
-| Tomato | 72 | 45 | 1.6 | 1 | 27 |
-| Corn | 80 | 50 | 1.6 | 1 | **30** |
+| Tomato | 72 | 45 | 1.6 | 2 | 13.5 |
+| Corn | 80 | 50 | 1.6 | 2 | 15 |
 | Leaves | 8 | 0 | – | 7 | 1 |
-| Egg | 70 | ~33 | 2.1 | ~8.3 | ~4.5 |
+| Egg | 70 | ~33 | 2.1 | ~9 | ~4 |
 | Milk | 105 | 60 | 1.75 | 21 | 2 |
 | Wheat Flour | 275 | 150 | 1.8 | 8 | 16 |
 | Carrot Flour | 320 | 175 | 1.8 | 8 | 18 |
-| Rice Flour | 345 | 175 | 2.0 | 8 | 21 |
-| Corn Flour | 520 | 250 | 2.1 | 8 | **34** |
+| Rice Flour | 345 | 175 | 2.0 | 8 | **21** |
+| Corn Flour | 520 | 250 | 2.1 | 13 | **21** |
 | Cream | 260 | 120 | 2.2 | 45 | 3 |
-| Bread | 715 | 300 | 2.4 | 19 | 22 |
-| Cookies | 590 | ~243 | 2.4 | ~40 | 9 |
-| Corn Bread | 855 | ~317 | 2.7 | ~28 | 19 |
+| Bread | 715 | 300 | 2.4 | 19 | **22** |
+| Cookies | 590 | ~243 | 2.4 | ~41 | 8 |
+| Corn Bread | 855 | ~317 | 2.7 | ~34 | 16 |
 
 Kiểm chứng thêm (2026-12-15): 3386 = 13×70 + 715 + 3×275 + 13×72; 3305 = 855 + 13×70 + 3×275 + 715; 3623 = 19×49 + 855 + 13×72 + 17×53.
 
@@ -306,7 +311,7 @@ Nguồn: danh mục server (`/api/catalog/items`, `/api/catalog/item-sources`) v
 | Tomato Juice | 3 Tomato | 7 phút | 135 |
 | **Storm Bottle** | 1 Carrot Juice + 1 Tomato Juice | 3 giờ | **240** |
 
-- NL bỏ ra ~15–18/bình: trồng 9 (carrot 1 NL, tomato 2 NL theo danh mục server) + ép 2 lần × 3 + có thể thêm 3 NL ở Energy Factory (*3 NL/lần làm là theo các xưởng khác, chưa đo thật*).
+- NL bỏ ra ~15–18/bình: trồng 9 (carrot 1 NL, tomato 2 NL) + ép 2 lần × 3 + có thể thêm 3 NL ở Energy Factory (*3 NL/lần làm là theo các xưởng khác, chưa đo thật*).
 - **Lời ròng ~57–60 NL/bình** → ~4 gold tiền hạt / 1 NL (mua năng lượng: 13 gold / NL).
 - Uống được cả khi thanh đã đầy (vượt mức tối đa). Bán được trên chợ.
 - Bình xanh cũ (Energy Bottle) vẫn cho 50 NL, không còn làm mới được.
