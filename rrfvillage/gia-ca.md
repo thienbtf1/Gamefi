@@ -286,3 +286,44 @@ Cherry Tree, Oak Tree, Pine Tree **giống hệt nhau**. Mỗi món tung xác su
 - Xui là bình thường: chặt 20 lần trung bình 5 lá, nhưng ~9% khả năng chỉ được ≤ 2 lá.
 - Mỗi lần chặt còn ra thêm gỗ, sợi, gỗ cứng, nhựa → NL chặt cây không chỉ để lấy lá.
 - Chặt cây và đào mỏ đôi khi hiện popup **kiểm tra người thật** (PresenceCheck: chạm đúng ô trong thời gian giới hạn).
+
+## 12. Nhà máy năng lượng (Energy Factory) – Storm Bottle (cập nhật 2026-12-27)
+
+Nguồn: danh mục server (`/api/catalog/items`, `/api/catalog/item-sources`) và thông báo của đội ngũ RRF.
+
+### Mua một lần
+
+| Nhà máy | Level | Giá | Thời gian xây |
+|---|---|---|---|
+| Juice Factory (nước ép) | 10 | 8,000 gold | 15 phút |
+| Energy Factory (năng lượng) | 12 | 25,000 gold | 45 phút |
+
+### Công thức 1 Storm Bottle (+75 NL)
+
+| Món | Nguyên liệu | Thời gian | Tiền hạt |
+|---|---|---|---|
+| Carrot Juice | 3 Carrot | 5 phút | 105 |
+| Tomato Juice | 3 Tomato | 7 phút | 135 |
+| **Storm Bottle** | 1 Carrot Juice + 1 Tomato Juice | 3 giờ | **240** |
+
+- NL bỏ ra ~15–18/bình: trồng 9 (carrot 1 NL, tomato 2 NL theo danh mục server) + ép 2 lần × 3 + có thể thêm 3 NL ở Energy Factory (*3 NL/lần làm là theo các xưởng khác, chưa đo thật*).
+- **Lời ròng ~57–60 NL/bình** → ~4 gold tiền hạt / 1 NL (mua năng lượng: 13 gold / NL).
+- Uống được cả khi thanh đã đầy (vượt mức tối đa). Bán được trên chợ.
+- Bình xanh cũ (Energy Bottle) vẫn cho 50 NL, không còn làm mới được.
+
+### Số bình theo loại đất
+
+| Đất | Số bình | NL/ngày (chưa trừ công) |
+|---|---|---|
+| Homestead | 1 / 2 ngày | 37.5 |
+| Outpost | 2 / ngày | 150 |
+| **Highlands (đất của mình)** | **3 / ngày** | **225** |
+| Skyrealm | 4 / ngày (làm 2 bình cùng lúc) | 300 |
+
+Giới hạn tính cho cả người chơi lẫn miếng đất: thêm đất thứ hai hay scholar cùng đất không được thêm bình.
+
+### Highlands mỗi ngày
+
+- Cần 9 Carrot + 9 Tomato = **720 gold** tiền hạt → 225 NL, **lời ròng ~170–180 NL**.
+- Hoàn vốn (nếu lẽ ra phải mua NL giá 13 gold): ~17 ngày nếu đã có Juice Factory, ~22 ngày nếu mua cả hai.
+- Trước khi tự làm, so với giá Storm Bottle trên chợ (chưa có số liệu).
